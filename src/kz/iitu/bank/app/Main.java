@@ -35,7 +35,6 @@ public class Main {
 
         loadData(bank);
 
-        // Наблюдатели подписываются ПОСЛЕ загрузки и демо-данных
         bank.addListener(new AuditLogListener(storage));
         bank.addListener(new LargeOperationAlert(new BigDecimal("1000000")));
 
