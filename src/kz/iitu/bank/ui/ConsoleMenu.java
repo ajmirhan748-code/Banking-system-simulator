@@ -69,7 +69,7 @@ public class ConsoleMenu {
                 System.out.println(LINE);
                 item.action().run();
                 if (item.changesData()) {
-                    bank.saveAll(); // автосохранение после каждой изменяющей операции
+                    bank.saveAll();
                 }
             } catch (InsufficientFundsException e) {
                 System.out.println("  ОТКАЗ: " + e.getMessage());
