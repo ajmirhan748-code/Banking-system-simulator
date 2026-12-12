@@ -30,7 +30,7 @@ final class DemoData {
                 AccountFactory.defaultParams(AccountType.SAVINGS)).getId();
 
         bank.transfer(a1, d1, new BigDecimal("25000"));
-        bank.withdraw(d2, new BigDecimal("80000"));   // Данияр взял деньги в кредит
+        bank.withdraw(d2, new BigDecimal("80000"));
         bank.transfer(o1, a2, new BigDecimal("100000"));
     }
 }

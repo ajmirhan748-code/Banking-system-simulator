@@ -29,7 +29,6 @@ public class SavingsAccount extends InterestBearingAccount {
         return AccountType.SAVINGS;
     }
 
-    /** [годовая ставка] */
     @Override
     public List<BigDecimal> getParameters() {
         return List.of(getAnnualRatePercent());

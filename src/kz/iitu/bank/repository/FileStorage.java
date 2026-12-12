@@ -49,7 +49,7 @@ public class FileStorage {
         List<String> errors = new ArrayList<>();
 
         if (Files.notExists(file)) {
-            return new LoadResult<>(items, errors); // первый запуск — это не ошибка
+            return new LoadResult<>(items, errors);
         }
 
         try (BufferedReader reader = Files.newBufferedReader(file, StandardCharsets.UTF_8)) {
@@ -58,11 +58,11 @@ public class FileStorage {
             while ((line = reader.readLine()) != null) {
                 lineNo++;
                 if (lineNo == 1 || line.isBlank()) {
-                    continue; // заголовок и пустые строки
+                    continue;
                 }
                 try {
                     items.add(mapper.fromCsv(line));
-                } catch (RuntimeException e) { // NumberFormat, DateTimeParse, IllegalArgument...
+                } catch (RuntimeException e) {
                     errors.add(fileName + ", строка " + lineNo + ": " + e.getMessage());
                 }
             }

@@ -45,7 +45,7 @@ public abstract class Account implements Identifiable, Comparable<Account> {
 
     public abstract List<BigDecimal> getParameters();
 
-    // ---------- Общая логика для всех счетов ----------
+
 
     public void deposit(BigDecimal amount) throws InvalidAmountException {
         validateAmount(amount);
@@ -84,7 +84,6 @@ public abstract class Account implements Identifiable, Comparable<Account> {
         return value.setScale(SCALE, RoundingMode.HALF_UP);
     }
 
-    // ---------- Геттеры (сеттеров нет: баланс меняется только через операции) ----------
 
     @Override
     public String getId() {
