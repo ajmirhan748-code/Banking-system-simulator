@@ -89,3 +89,11 @@ kz.iitu.bank
 * Сберегательный: в минус нельзя, проценты (по умолчанию 12% годовых) = остаток × ставка / 12.
 * Кредитный: можно тратить до лимита (по умолчанию 500 000), проценты (24% годовых) начисляются на долг.
 * Деньги хранятся в `BigDecimal`, а не `double`, чтобы не было ошибок округления.
+
+## Why it matters
+
+This project is a full example of a banking system.
+Its goal is to help people understand how a bank system works.
+It shows this through an example.
+My team uses this project.
+For my team, it is a way to learn about the banking system.
